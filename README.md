@@ -115,9 +115,9 @@ Bacharelado em Ciência da Computação — Em andamento.
 - 🥇 Finalista da 13ª e 14ª Olimpíada Nacional em História do Brasil (ONHB) — Medalha de Cristal.
 - 🥈 Medalha de Prata na XXIV Olimpíada Brasileira de Astronomia (OBA).
 - 🥉 Medalha de Bronze na Olimpíada Brasileira de Geografia (OBG) 2021.
-- 🥈 Medalha de Prata na Olimpíada de Filosofia (OFOP) 2022.
-- 🏅 Menção Honrosa na Olimpíada de Filosofia (OFOP) 2020.
-- 🥉 Medalha de Bronze na International Philosophy Olympiad (IPHCO) 2019.
+- 🥈 Medalha de Prata na Olimpíada de Física do Oeste Potiguar (OFOP) 2022.
+- 🏅 Menção Honrosa na Olimpíada de Física do Oeste Potiguar (OFOP) 2020.
+- 🥉 Medalha de Bronze na International Physics and Culture Olympiad (IPHCO) 2019.
 
 ---
 
