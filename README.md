@@ -4,7 +4,7 @@
 
 Sou estudante de Ciência da Computação e desenvolvedor Full Stack, interessado em construir aplicações web, desenvolver soluções escaláveis e explorar novas tecnologias.
 
-Tenho experiência acadêmica e prática no desenvolvimento de aplicações utilizando Java, Spring Boot, JavaScript e React. Gosto de trabalhar tanto no backend quanto no frontend, buscando escrever código organizado, reutilizável e de fácil manutenção.
+Tenho experiência acadêmica e prática no desenvolvimento de aplicações utilizando Java, Spring Boot, Node.js, TypeScript, JavaScript e React. Gosto de trabalhar tanto no backend quanto no frontend, buscando escrever código organizado, reutilizável e de fácil manutenção.
 
 Atualmente, estou aprimorando meus conhecimentos em arquitetura de software, desenvolvimento de APIs REST, integração entre sistemas e construção de interfaces modernas.
 
