@@ -143,7 +143,7 @@ Bacharelado em Ciência da Computação — Em andamento.
 
 Estou aberto a oportunidades, projetos colaborativos e conexões com pessoas da área de tecnologia.
 
-- 💼 LinkedIn: [Meu LinkedIn](www.linkedin.com/in/riquelmo-medeiros)
+- 💼 LinkedIn: [Riquelmo Medeiros](https://www.linkedin.com/in/riquelmo-medeiros/)
 - 🐙 GitHub: [Meus repositórios](https://github.com/RickM19)
 - 📧 E-mail: riquelmo14br@gmail.com
 
