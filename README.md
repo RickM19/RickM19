@@ -1,4 +1,4 @@
-# 👋 Olá! Eu sou Rick
+# 👋 Olá! Eu sou Riquelmo Medeiros
 
 🎓 Estudante de **Ciência da Computação na UFERSA** | 💻 Desenvolvedor Full Stack
 
